@@ -150,7 +150,7 @@ function App() {
               </div>
               <div className="sm:ml-auto flex items-center gap-2 text-sm text-text-muted">
                 <Calendar className="w-3.5 h-3.5" />
-                <span>2022.11 ~ 현재</span>
+                <span>2022.11 ~ 2026.04</span>
                 <span className="px-2 py-0.5 rounded-full bg-accent-green/15 text-accent-green text-xs font-medium ml-2">재직중</span>
               </div>
             </div>
